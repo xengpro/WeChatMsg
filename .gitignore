@@ -12,9 +12,14 @@ app/data/avatar
 app/data/image2
 app/data/emoji
 app/DataBase/Msg/*
+server
 *.db
+*.bin
+*.json
+*.txt
 *.ui
 *.pyc
+*.bat
 *.log
 *.spec
 test*
